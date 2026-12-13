@@ -4,7 +4,7 @@
  * Plugin Name:          Wareferry for JD Logistics
  * Plugin URI:           https://davefx.com/
  * Description:          Send WooCommerce orders to your JD Logistics fulfilment warehouse and track them until delivery. Not affiliated with or endorsed by JD Logistics.
- * Version:              0.1.2
+ * Version:              0.1.3
  * Requires at least:    7.0
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -44,7 +44,7 @@ defined( 'ABSPATH' ) || exit;
 if ( function_exists( 'wfjdl_fs' ) ) {
     wfjdl_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'WFJDL_VERSION', '0.1.2' );
+    define( 'WFJDL_VERSION', '0.1.3' );
     define( 'WFJDL_PLUGIN_FILE', __FILE__ );
     define( 'WFJDL_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
     define( 'WFJDL_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
